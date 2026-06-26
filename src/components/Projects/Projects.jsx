@@ -3,7 +3,7 @@ import ProjectCard from "./ProjectCard";
 import Trash2CashImg from "../../assets/1769624257632.jpeg";
 import TaskOrganiserImg from "../../assets/Screenshot 2026-03-25 233049.png";
 import { motion } from "framer-motion";
-import HandGesture from "../../assets/Screenshot 2026-06-26 171346.png"
+import HandGesture from "../../assets/hand.png"
 const Projects = () => {
   return (
     <section id="Projects" className="px-6 md:px-20 py-16 md:py-24 text-white">
