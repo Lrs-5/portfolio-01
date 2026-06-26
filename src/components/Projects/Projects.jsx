@@ -3,7 +3,7 @@ import ProjectCard from "./ProjectCard";
 import Trash2CashImg from "../../assets/1769624257632.jpeg";
 import TaskOrganiserImg from "../../assets/Screenshot 2026-03-25 233049.png";
 import { motion } from "framer-motion";
-
+import HandGesture from "../../assets/Screenshot 2026-06-26 171346.png"
 const Projects = () => {
   return (
     <section id="Projects" className="px-6 md:px-20 py-16 md:py-24 text-white">
@@ -46,6 +46,13 @@ const Projects = () => {
           demoLink="https://taskorganiser-01.netlify.app/"
           sourceLink="#"
         />
+        <ProjectCard
+  image={HandGesture}
+  title="Hand-emoji guess"
+  main="A React-based web application that uses the device camera to recognize hand gestures and display the corresponding emoji in real time."
+  demoLink="#"
+  sourceLink="https://github.com/Lrs-5/hand-gestured.git"
+/>
       </motion.div>
     </section>
   );
