@@ -90,7 +90,7 @@ const Experience = () => {
                 <h2 className="text-xl md:text-2xl font-semibold">
                   MERN Stack Summer Intern
                 </h2>
-                <p className="text-gray-400 text-sm">CodeBeat • Summer Internship</p>
+                <p className="text-gray-400 text-sm">CodeBeat • Summer Internship • 2025</p>
               </div>
             </div>
 
@@ -101,6 +101,27 @@ const Experience = () => {
               <li>• Improved practical understanding of frontend and backend integration.</li>
             </ul>
           </div>
+          
+
+               <div className="bg-[#111827] border border-white/10 rounded-3xl p-8 shadow-lg hover:shadow-[0_0_30px_rgba(70,86,151,0.2)] transition-all duration-300 hover:-translate-y-2">
+            <div className="flex items-center gap-4 mb-5">
+              <div className="w-14 h-14 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl shadow-md">
+                V
+              </div>
+              <div>
+                <h2 className="text-xl md:text-2xl font-semibold">
+                  LLM Python Summer Intern
+                </h2>
+                <p className="text-gray-400 text-sm">Vigor • Summer Internship • 2026</p>
+              </div>
+            </div>
+
+            <ul className="text-gray-300 leading-8 text-sm md:text-base">
+               </ul>
+          </div>
+
+
+
         </motion.div>
       </div>
     </section>
